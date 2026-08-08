@@ -9,6 +9,8 @@
 ## 📌 Project Overview
 Diabetic Retinopathy (DR) is a leading cause of blindness worldwide. This project provides an automated, clinical-grade screening tool to classify the severity of DR from retinal fundus images. 
 
+DATASET:   https://www.kaggle.com/c/aptos2019-blindness-detection
+
 Unlike standard end-to-end classification models, this project utilizes a **Hybrid Architecture** that combines the powerful spatial feature extraction capabilities of Deep Learning (ResNet50) with the robust mathematical classification boundaries of Support Vector Machines (SVM).
 
 ## 🚀 Key Features
