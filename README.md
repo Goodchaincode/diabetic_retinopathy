@@ -22,6 +22,7 @@ Unlike standard end-to-end classification models, this project utilizes a **Hybr
 ## 🧠 Core Implementation: Preprocessing
 The secret to the high accuracy of this model lies in the preprocessing phase rather than just the network depth. Here is the core implementation used to process the raw fundus images before feeding them to the ResNet50 extractor:
 
+Andrei Voronkov  EasyChair (Wales, England) published :2026
 Published Research  :  https://easychair.org/conferences/submission?a=38055049&submission=7890837
 
 ```python
