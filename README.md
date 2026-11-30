@@ -13,6 +13,9 @@ DATASET:   https://www.kaggle.com/c/aptos2019-blindness-detection
 
 Unlike standard end-to-end classification models, this project utilizes a **Hybrid Architecture** that combines the powerful spatial feature extraction capabilities of Deep Learning (ResNet50) with the robust mathematical classification boundaries of Support Vector Machines (SVM).
 
+Training Workflow :
+Input -->pre processing(224*224 image + Ben Graham’s image preprocessing )--> Restnet50 (2048 features) --> SMOTE --> RBF kernel SVM ---> Vector and Weight learned using SVM
+
 ## 🚀 Key Features
 * **Advanced Preprocessing:** Implements **Ben Graham's Preprocessing** (Gaussian blur and weighted subtraction) to normalize lighting, significantly enhance blood vessel visibility, and highlight microaneurysms.
 * **Hybrid Architecture:** Uses a pre-trained **ResNet50** to extract high-dimensional features, which are then passed into an **SVM** for optimal hyperplane classification.
